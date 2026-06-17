@@ -18,7 +18,7 @@
 
 **The independent music streaming and beat licensing platform built for creators who refuse to settle.**
 
-[**aurtiz.com**](https://aurtiz.com) · [Download App](#-download-the-app) · [Docs](./docs/README.md) · [Beat Marketplace](https://aurtiz.com/beats) · [Pro Plan](https://aurtiz.com/pro)
+[**aurtiz.com**](https://aurtiz.com) · [Download App](#-download-the-app) · [Docs](./docs/README.md) · [Beat Marketplace](https://aurtiz.com/store) · [Pro Plan](https://aurtiz.com/pro)
 
 </div>
 
